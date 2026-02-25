@@ -1,28 +1,24 @@
 ---
-title: 'Introduction'
-description: 'Example section for showcasing API endpoints'
+title: "Introduction"
+description: "Build API documentation from OpenAPI specs — interactive playgrounds included"
+icon: "code"
 ---
-
-<Note>
-  If you're not looking to build API reference documentation, you can delete
-  this section by removing the api-reference folder.
-</Note>
 
 ## Welcome
 
-There are two ways to build API documentation: [OpenAPI](https://mintlify.com/docs/api-playground/openapi/setup) and [MDX components](https://mintlify.com/docs/api-playground/mdx/configuration). For the starter kit, we are using the following OpenAPI specification.
+Build API documentation in two ways: [OpenAPI](https://mintlify.com/docs/api-playground/openapi/setup) (auto-generated) or [MDX components](https://mintlify.com/docs/api-playground/mdx/configuration) (manual). This starter uses OpenAPI.
 
 <Card
-  title="Plant Store Endpoints"
+  title="Plant Store API"
   icon="leaf"
   href="https://github.com/mintlify/starter/blob/main/api-reference/openapi.json"
 >
-  View the OpenAPI specification file
+  View the OpenAPI specification
 </Card>
 
 ## Authentication
 
-All API endpoints are authenticated using Bearer tokens and picked up from the specification file.
+All endpoints use Bearer token authentication, defined in the OpenAPI spec:
 
 ```json
 "security": [
@@ -31,3 +27,26 @@ All API endpoints are authenticated using Bearer tokens and picked up from the s
   }
 ]
 ```
+
+## Endpoints
+
+Explore the example endpoints to see how Mintlify renders API documentation:
+
+<CardGroup cols={2}>
+  <Card title="GET /plants" icon="arrow-down" href="/api-reference/endpoint/get">
+    Retrieve plant resources
+  </Card>
+  <Card title="POST /plants" icon="plus" href="/api-reference/endpoint/create">
+    Create new plants
+  </Card>
+  <Card title="DELETE /plants" icon="trash" href="/api-reference/endpoint/delete">
+    Remove plants
+  </Card>
+  <Card title="Webhooks" icon="bell" href="/api-reference/endpoint/webhook">
+    Event notifications
+  </Card>
+</CardGroup>
+
+<Note>
+  Not building API docs? Remove the `api-reference` folder and its navigation entries from `docs.json`.
+</Note>
