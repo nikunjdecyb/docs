@@ -1,16 +1,15 @@
 # Docs Hub
 
-A Mintlify-powered documentation site. Use this starter kit to get your docs deployed and ready to customize.
+A Mintlify-powered documentation site. Get your docs deployed and ready to customize in minutes.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+## What's included
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+- **Guide pages** — Quickstart, development, and content essentials
+- **Customization** — Themes, colors, and navigation
+- **API reference** — OpenAPI support with interactive playgrounds
+- **MDX components** — Cards, code blocks, accordions, and more
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+**[Quickstart →](https://starter.mintlify.com/quickstart)** · **[Mintlify docs](https://mintlify.com/docs)**
 
 ## Development
 
